@@ -1,0 +1,21 @@
+{
+  "name": "backend-foundation-node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/archijain23/backend-foundation-node.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/archijain23/backend-foundation-node/issues"
+  },
+  "homepage": "https://github.com/archijain23/backend-foundation-node#readme"
+}
